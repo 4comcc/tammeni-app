@@ -1,0 +1,29 @@
+name: tammeni
+description: "طمّني — daily 'I'm OK' circle for the people who worry about each other."
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+  http: ^1.2.2
+  shared_preferences: ^2.3.3
+  flutter_timezone: ^4.1.0
+  share_plus: ^10.1.2
+  firebase_core: ^3.8.1
+  firebase_messaging: ^15.1.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  generate: false

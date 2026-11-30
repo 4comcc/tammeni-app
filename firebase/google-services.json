@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "786650345171",
+    "project_id": "tammeni-c825f",
+    "storage_bucket": "tammeni-c825f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:786650345171:android:336e7ff6735e706be66e26",
+        "android_client_info": {
+          "package_name": "com.egyptweb.tammeni"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3UoRRWYUrbgcRG7wx5nytCEBQ3n93_zc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
