@@ -3,6 +3,8 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
+permissions:
+  contents: write
 env:
   API_URL: https://tammeni-api.vercel.app
 jobs:
@@ -24,3 +26,9 @@ jobs:
         with:
           name: tammeni-apk
           path: build/app/outputs/flutter-apk/app-release.apk
+      - name: Publish APK to a GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp build/app/outputs/flutter-apk/app-release.apk tammeni.apk
+          gh release create "apk-${{ github.run_number }}" tammeni.apk --title "Tammeni APK #${{ github.run_number }}" --notes "Android build (API: ${{ env.API_URL }})"
